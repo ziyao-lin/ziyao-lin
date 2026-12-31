@@ -1,44 +1,43 @@
-<a href="https://ziyao-lin.github.io/en/"><img align="right" width="52" src="https://raw.githubusercontent.com/ziyao-lin/ziyao-lin.github.io/e1e01da48a046101f28deafe7870ee25ef8df36f/assets/brand-mark.svg" alt="Ziyao Lin's personal mark"></a>
-
 # Ziyao Lin · 林子垚
 
-**M.S. student in Computer Science, Huazhong University of Science and Technology (HUST)**
+M.S. student in Computer Science at **Huazhong University of Science and Technology (HUST)**.
 
-My research focuses on graph machine learning, anomaly detection, and cross-graph generalization. Beyond graphs, I am interested in how learning systems acquire capabilities, make decisions, and can be meaningfully evaluated.
+My research focuses on graph machine learning, anomaly detection and cross-graph generalization. I am also exploring multi-agent learning and language model evaluation.
 
-[Personal website](https://ziyao-lin.github.io/en/) · [中文主页](https://ziyao-lin.github.io/) · [LinkedIn](https://www.linkedin.com/in/ziyaolin/) · [ORCID](https://orcid.org/0009-0008-4628-2206) · [Contact](mailto:ziyaolin@hust.edu.cn)
+[Website](https://ziyao-lin.github.io/en/) · [中文](https://ziyao-lin.github.io/) · [LinkedIn](https://www.linkedin.com/in/ziyaolin/) · [ORCID](https://orcid.org/0009-0008-4628-2206) · [Email](mailto:ziyaolin@hust.edu.cn)
 
 ## Selected work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ziyao-lin/KU-GAD">KU-GAD</a></h3>
-      <p><strong>Graph anomaly detection · ICLR 2027 · First author</strong></p>
-      <a href="https://github.com/ziyao-lin/KU-GAD"><img width="400" src="https://raw.githubusercontent.com/ziyao-lin/KU-GAD/6efb29c644567dfdb74c7c068fa56ba1aa58f828/assets/framework.png" alt="Published KU-GAD framework: normal-calibrated multi-hop responses, hop-sequence reader, and known–unlabeled discrimination"></a>
-      <p>Learning anomaly ranking directly from the contrast between verified normal nodes and the unlabeled population. Accepted at ICLR 2027.</p>
-      <p><a href="https://arxiv.org/abs/2612.36355">Paper</a> · <a href="https://github.com/ziyao-lin/KU-GAD">Code &amp; reproduction</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ziyao-lin/Liar-Dice">Liar Dice Playground</a></h3>
-      <p><strong>Multi-agent reinforcement learning · Co-developed</strong></p>
-      <a href="https://liardice.senyao.org/"><img width="400" src="https://raw.githubusercontent.com/ziyao-lin/Liar-Dice/30da20a67cf5725163e23da53b0e2c8d0c2d5d34/assets/playground-demo.gif" alt="An actual game against a learned PPO agent, including the reveal and replay of its decision"></a>
-      <p>An imperfect-information learning environment and browser playground. Play against agents, replay their decisions, and compare learned and probabilistic policies.</p>
-      <p><a href="https://liardice.senyao.org/">Play online</a> · <a href="https://github.com/ziyao-lin/Liar-Dice">Code &amp; experiments</a></p>
-    </td>
-  </tr>
-</table>
+### KU-GAD
 
-### [Senyao Eval](https://eval.senyao.org/)
+**ICLR 2027 · First author**
 
-Independent exploration of language model capabilities, with a curated public evaluation showcase and an emphasis on task design, model behavior, and verifiable experimental evidence.
+Learning anomaly rankings from the contrast between known-normal and unlabeled nodes.
 
-[Explore the public showcase](https://eval.senyao.org/)
+[![The KU-GAD framework from the paper](https://raw.githubusercontent.com/ziyao-lin/KU-GAD/6efb29c644567dfdb74c7c068fa56ba1aa58f828/assets/framework.png)](https://github.com/ziyao-lin/KU-GAD)
 
-## Other engineering work
+**[Paper](https://arxiv.org/abs/2612.36355)** · [Code & reproduction](https://github.com/ziyao-lin/KU-GAD)
 
-- [GPU Resource Observatory](https://ziyao-lin.github.io/en/engineering/gpu-observatory/) — interactive demonstration of multi-node GPU resource observability.
-- [Delay Monitor](https://github.com/ziyao-lin/delay-monitor#english) — a local network latency diagnostics utility.
-- [Smart Screen](https://github.com/ziyao-lin/Smart-Screen) — a RISC-V and Bluetooth Low Energy smart display project.
+### Liar Dice Playground
 
-More research, engineering work, and background: [ziyao-lin.github.io](https://ziyao-lin.github.io/en/).
+**Multi-agent reinforcement learning · Co-developed**
+
+An imperfect-information game in which you can play against agents, compare policies and replay their decisions.
+
+[![A real Liar Dice match and its decision replay](https://raw.githubusercontent.com/ziyao-lin/Liar-Dice/30da20a67cf5725163e23da53b0e2c8d0c2d5d34/assets/playground-demo.gif)](https://liardice.senyao.org/)
+
+**[Play online](https://liardice.senyao.org/)** · [Code & experiments](https://github.com/ziyao-lin/Liar-Dice)
+
+### Senyao Eval
+
+Exploring language model capabilities through task design, behavioral analysis and verifiable evaluation results.
+
+**[Explore the public showcase](https://eval.senyao.org/)**
+
+## Other engineering projects
+
+- [GPU Resource Observatory](https://ziyao-lin.github.io/en/engineering/gpu-observatory/) — interactive GPU resource observability demo.
+- [Delay Monitor](https://github.com/ziyao-lin/delay-monitor#english) — local network latency diagnostics.
+- [Smart Screen](https://github.com/ziyao-lin/Smart-Screen) — RISC-V and Bluetooth Low Energy display.
+
+[More about my research and engineering work](https://ziyao-lin.github.io/en/).
